@@ -1,5 +1,17 @@
 # Problem 5.1: the whole argument
 
+> [!IMPORTANT]
+> **Historical working draft — December 22, 2026**
+>
+> This document predates the completed Lean 4 formalization.
+> It is preserved as a record of the mathematical approach
+> and its development. Some internal file references and
+> verification status descriptions are outdated.
+>
+> The authoritative formal results are in `Final.lean` and
+> `FC.lean`. See `REBUILD.txt` and `axioms.txt` for the
+> reported verification results.
+
 Draft, fourth version, 22 Dec 2026. The first version was reviewed by Astra 6.3 (`../astra-audit/P51-audit.md`). The review found no counterexample to any theorem, but three mistakes in the argument: a wrong count in Appendix A.4, a missing exception in ST (section 3), and a search program for section 10 that left out cases. All three were repaired in the second version. The third version needs only graphs with up to 20 vertices instead of 26 (sections 4 to 9), and Lemma 7 has a new proof. Astra reviewed that version too (`../astra-audit-v3/P51-v3-audit.md`) and found one gap, in the new proof of Lemma 7. This fourth version closes it. Section 12 lists all changes.
 
 The argument is computer-assisted: the short even cycles (section 9) and several finite tables rest on programs, and each of these was confirmed by a second program. Claude wrote the argument, except for the part of section 10 that is by Astra. **No human has checked it.** In Lean there are so far section 1, the edge cuts with 2 edges (section 2), and the length 10 case of section 9. The last one still assumes KC, ST and the results of sections 4 to 6.
