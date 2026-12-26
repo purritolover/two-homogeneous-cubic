@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the following metadata."
+type: software
+title: "Homogeneous Coloring of Cubic Graphs: Lean 4 Proofs of the Lužar–Soták Conjectures (Problems 5.1 and 5.2)"
+authors:
+  - family-names: Norman
+    given-names: August
+doi: "10.5281/zenodo.25667468"
+date-released: 2026-12-26
+license: Apache-2.0
+repository-code: "https://github.com/purritolover/two-homogeneous-cubic"
+keywords:
+  - Graph theory
+  - Combinatorics
+  - Cubic graphs
+  - Homogeneous coloring
+  - Lean 4
+  - Formal verification
+  - Automated theorem proving
