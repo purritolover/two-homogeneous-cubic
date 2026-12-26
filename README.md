@@ -11,7 +11,7 @@ A colouring is *2-homogeneous* if it is proper and every vertex sees exactly two
 
 ## How this was made
 
-The proof, the search programs and the Lean files were written by Claude (Anthropic) in a project run by [YOUR NAME]. A second AI model, Astra 6.3, reviewed the informal argument and contributed a part of it. As far as we know, no mathematician has checked the informal argument. The claim rests on the Lean check.
+The proof, the search programs and the Lean files were written by Claude (Anthropic) in a project run by August Norman. A second AI model, Astra 6.3, reviewed the informal argument and contributed a part of it. As far as we know, no mathematician has checked the informal argument. The claim rests on the Lean check.
 
 ## What is here
 
