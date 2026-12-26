@@ -1,5 +1,7 @@
 # Homogeneous Coloring of Cubic Graphs: Lean 4 Proofs of the Lužar–Soták Conjectures (Problems 5.1 and 5.2)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25667468.svg)](https://doi.org/10.5281/zenodo.25667468)
+
 **Status:** all 8,870 files were rebuilt from the release file `p51-sources.tar.xz` alone, with no failures, on 24 December 2026 (Lean 4.34.1, Mathlib v4.34.1). Both theorems use only the three standard axioms. Lean's output is in `REBUILD.txt`. The rebuild was run by Claude on cloud machines. We don't know of an independent rebuild by anyone else yet.
 
 This is a machine-checked proof of Problems 5.1 and 5.2 of B. Lužar and R. Soták, "Homogeneous coloring of cubic graphs", in *Open problems of the 33rd Workshop on Cycles and Colourings*, [arXiv:2511.02892](https://arxiv.org/abs/2511.02892).
