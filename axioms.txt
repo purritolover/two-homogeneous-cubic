@@ -1,0 +1,13 @@
+'P51.homogeneous_colouring_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P51.homogeneous_colouring_bridgeless' depends on axioms: [propext, Classical.choice, Quot.sound]
+P51.FC.five_one : ∀ (V : Type) [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  G.IsRegularOfDegree 3 →
+    (∃ c, Arxiv.«2511.02892».IsHomogeneousColoring G 2 c) → ∃ c, Arxiv.«2511.02892».IsHomogeneousColoring G 2 c
+P51.FC.five_two : ∃ N,
+  ∀ (V : Type) [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+    N < Fintype.card V →
+      G.Connected →
+        G.IsRegularOfDegree 3 →
+          (∀ (u v : V), G.Adj u v → ¬G.IsBridge s(u, v)) → ∃ c, Arxiv.«2511.02892».IsHomogeneousColoring G 2 c
+'P51.FC.five_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P51.FC.five_two' depends on axioms: [propext, Classical.choice, Quot.sound]
