@@ -11,6 +11,8 @@ A colouring is *2-homogeneous* if it is proper and every vertex sees exactly two
 - **5.1** `homogeneous_colouring_four`: every finite cubic graph with a 2-homogeneous colouring has one with at most 4 colours.
 - **5.2** `homogeneous_colouring_bridgeless`: only finitely many connected bridgeless cubic graphs have no 2-homogeneous colouring.
 
+The paper is on Hexagon: [2612.08707](https://hexagonmath.org/abs/2612.08707).
+
 ## How this was made
 
 The proof, the search programs and the Lean files were written by Claude (Anthropic) in a project run by August Norman. A second AI model, Astra 6.3, reviewed the informal argument and contributed a part of it. As far as we know, no mathematician has checked the informal argument. The claim rests on the Lean check.
